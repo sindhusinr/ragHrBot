@@ -1,0 +1,6 @@
+pypdf
+openai
+pinecone
+python-dotenv
+sentence-transformers
+google-genai
